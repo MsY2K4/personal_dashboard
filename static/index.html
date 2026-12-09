@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Dashboard</title>
+  <link rel="manifest" href="/static/manifest.json">
+  <link rel="icon" href="/static/icon.svg">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <form id="login" class="login" hidden>
+    <img src="/static/icon.svg" alt="" width="56" height="56">
+    <h1>My Dashboard</h1>
+    <input type="password" name="password" placeholder="Password" autocomplete="current-password" required>
+    <button class="primary">Log in</button>
+    <p class="error" id="login-error"></p>
+  </form>
+
+  <div id="app" hidden>
+    <aside id="sidebar">
+      <div class="brand"><img src="/static/icon.svg" alt="" width="28" height="28"> Dashboard</div>
+      <nav id="nav"></nav>
+    </aside>
+    <div class="main">
+      <header>
+        <input id="search" type="search" placeholder="Search everything…  ( / )" aria-label="Search">
+        <button data-action="bell" title="Notifications" aria-label="Notifications">🔔<span id="badge" hidden></span></button>
+        <button data-action="theme" title="Light / dark" aria-label="Toggle theme">🌓</button>
+      </header>
+      <div id="inbox" class="inbox" hidden></div>
+      <main id="view"></main>
+    </div>
+  </div>
+
+  <dialog id="dialog"></dialog>
+  <div id="toasts" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

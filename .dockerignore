@@ -1,0 +1,10 @@
+.env
+.env.*
+*.db
+dashboard-backup-*.json
+.venv/
+**/__pycache__/
+.pytest_cache/
+.git/
+*.zip
+*.rar
